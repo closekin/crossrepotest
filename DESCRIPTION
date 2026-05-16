@@ -1,0 +1,13 @@
+Package: crossrepotest
+Title: Test R-universe dependencies across multiple repo
+Description: Packages living in one R-universe can depend or import packages in others (not CRAN) via Additional_repositories field, like this
+Author: Mark V. Bravington <markb2@summerinsouth.net>
+Maintainer: Mark V. Bravington <markb2@summerinsouth.net>
+Depends: R (>= 4.5)
+Imports: atease, mvbutils (>= 2.12)
+Additional_repositories: https://markbravington.r-universe.dev
+KeepPlaintextDoco: yes
+NeedsCompilation: no
+ByteCompile: no
+License: GPL (>=2)
+Version: 1.0.7
